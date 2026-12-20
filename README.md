@@ -5,9 +5,9 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Garamond&size=32&pause=20&color=95BACB&center=true&width=435&height=43&lines=Cast+that+first+glance+,;“+your+smile+my+veins+"+.)](https://git.io/typing-svg)
 
 <a href="https://damonhill.atabook.org/">
-  <img src="https://cdn.phototourl.com/anon/2026-12-20-7d9e2e0a-f3a1-4a77-b593-fe5420091fa2.png" alt="ata" width="182" />
+  <img src="https://cdn.phototourl.com/anon/2026-12-20-7d9e2e0a-f3a1-4a77-b593-fe5420091fa2.png" alt="ata" width="97" />
 </a> <a href="https://pronouns.cc/@alechardy">
-  <img src="https://cdn.phototourl.com/anon/2026-12-20-f339d814-a5fc-4e3d-9424-25ff76f33cdc.png" alt="prns.cc" width="182" />
+  <img src="https://cdn.phototourl.com/anon/2026-12-20-f339d814-a5fc-4e3d-9424-25ff76f33cdc.png" alt="prns.cc" width="97" />
 </a>  <a href="https://hilleneuve.straw.page/">
-  <img src="https://cdn.phototourl.com/anon/2026-12-20-afa6ce73-799f-45cd-a114-2f8aa7097c64.png" alt="straw" width="182" />
+  <img src="https://cdn.phototourl.com/anon/2026-12-20-afa6ce73-799f-45cd-a114-2f8aa7097c64.png" alt="straw" width="97" />
 </a> 
