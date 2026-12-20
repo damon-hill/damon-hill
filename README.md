@@ -4,5 +4,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Garamond&size=26&pause=20&color=95BACB&center=true&width=435&height=43&lines=Cast+that+first+glance+,;“+your+smile+my+veins+"+.)](https://git.io/typing-svg)
 <div align="center">
   <a href="https://damonhill.atabook.org/">
-  <img src="https://cdn.phototourl.com/anon/2026-12-20-3d188f84-2e5e-481e-8d00-c61a81c5a03d.png" alt="straw" width="110" />
+  <img src="https://cdn.phototourl.com/anon/2026-12-20-d5428ddd-a99c-4eb8-9248-e1f77f75e9ae.png" alt="ata" width="110" />
+</a>  <a href="https://hilleneuve.straw.page/">
+  <img src="https://cdn.phototourl.com/anon/2026-12-20-93deb0b9-986b-4f71-b4a4-140383b9b05e.png" alt="straw" width="110" />
 </a>
